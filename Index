@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ryan Cyusa</title>
+<meta name="description" content="Contact card for Ryan Yvan Cyusa, Community Engagement &amp; Communications Officer at Rinda Ubuzima.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,600&family=Jost:wght@400;500&display=swap');
+
+  :root {
+    --bg: #ffffff;
+    --surface: #ffffff;
+    --ink: #1a1e24;
+    --ink-soft: #86898e;
+    --ink-faint: #b7b9bc;
+    --line: #ededeb;
+    --hover: #1a1e24;
+    --hover-ink: #ffffff;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #131518;
+      --surface: #1a1d22;
+      --ink: #edeef0;
+      --ink-soft: #a6adb6;
+      --ink-faint: #5b6472;
+      --line: #2b2f36;
+      --hover: #edeef0;
+      --hover-ink: #131518;
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #131518;
+    --surface: #1a1d22;
+    --ink: #edeef0;
+    --ink-soft: #a6adb6;
+    --ink-faint: #5b6472;
+    --line: #2b2f36;
+    --hover: #edeef0;
+    --hover-ink: #131518;
+  }
+
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--ink);
+    height: 100%;
+  }
+
+  body {
+    font-family: "Jost", ui-sans-serif, system-ui, sans-serif;
+    min-height: 100dvh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; }
+  }
+
+  .wrap {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 380px;
+    margin: 0 20px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    padding: 44px 32px 28px;
+    animation: rise 520ms cubic-bezier(.19,1,.22,1) both;
+  }
+
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .identity { text-align: center; margin-bottom: 30px; }
+
+  h1 {
+    font-family: "Bodoni Moda", serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-size: clamp(30px, 9vw, 38px);
+    letter-spacing: 0.01em;
+    color: var(--ink);
+    margin: 0 0 14px;
+    text-transform: uppercase;
+    line-height: 1;
+  }
+
+  .role {
+    font-family: "Jost", sans-serif;
+    font-weight: 400;
+    font-size: 11px;
+    letter-spacing: 0.19em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    margin: 0 0 5px;
+  }
+
+  .org {
+    font-family: "Jost", sans-serif;
+    font-weight: 400;
+    font-size: 10px;
+    letter-spacing: 0.19em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+  }
+
+  .divider {
+    height: 1px;
+    background: var(--line);
+    margin: 0 0 22px;
+  }
+
+  .meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 28px;
+  }
+
+  .meta-item .k {
+    font-family: "Jost", sans-serif;
+    font-size: 9px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    margin-bottom: 5px;
+  }
+
+  .meta-item .v {
+    font-family: "Jost", sans-serif;
+    font-weight: 500;
+    font-size: 12px;
+    letter-spacing: 0.02em;
+    color: var(--ink);
+  }
+
+  .meta-item.right { text-align: right; }
+
+  .actions {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    margin-bottom: 20px;
+  }
+
+  .action {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: var(--ink);
+    padding: 4px 0;
+  }
+
+  .action:focus-visible { outline: 1px solid var(--ink); outline-offset: 2px; }
+
+  .action-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: transparent;
+    border: 1px solid var(--line);
+    display: grid;
+    place-items: center;
+    transition: border-color 140ms ease, background 140ms ease;
+  }
+
+  .action:hover .action-icon,
+  .action:focus-visible .action-icon {
+    border-color: var(--hover);
+    background: var(--hover);
+  }
+
+  .action-icon svg { width: 16px; height: 16px; stroke: var(--ink-soft); fill: none; transition: stroke 140ms ease; }
+  .action:hover .action-icon svg,
+  .action:focus-visible .action-icon svg { stroke: var(--hover-ink); }
+
+  .action-label {
+    font-family: "Jost", sans-serif;
+    font-size: 8.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+  }
+
+  .copy-btn {
+    width: 100%;
+    font-family: "Jost", sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink);
+    background: transparent;
+    border: 1px solid var(--ink);
+    padding: 13px 18px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    transition: background 140ms ease, color 140ms ease;
+  }
+
+  .copy-btn:hover, .copy-btn:focus-visible { background: var(--hover); color: var(--hover-ink); }
+  .copy-btn:active { transform: scale(0.99); }
+  .copy-btn svg { width: 12px; height: 12px; stroke: currentColor; fill: none; }
+
+  .copy-status {
+    text-align: center;
+    font-family: "Jost", sans-serif;
+    font-size: 10px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    height: 16px;
+    margin-top: 12px;
+    opacity: 0;
+    transition: opacity 200ms ease;
+  }
+  .copy-status.show { opacity: 1; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="identity">
+    <h1>Ryan Cyusa</h1>
+    <p class="role">Community Engagement &amp; Communications</p>
+    <p class="org">Rinda Ubuzima · Kigali</p>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="meta">
+    <div class="meta-item">
+      <div class="k">Location</div>
+      <div class="v">Kigali, Rwanda</div>
+    </div>
+    <div class="meta-item right">
+      <div class="k">Local time</div>
+      <div class="v" id="localTime">GMT+2</div>
+    </div>
+  </div>
+
+  <nav class="actions" aria-label="Contact actions">
+    <a class="action" href="tel:+250787921794">
+      <span class="action-icon">
+        <svg viewBox="0 0 24 24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5c0-.6.4-1 1-1h3.2c.5 0 .9.3 1 .8l1 4a1 1 0 0 1-.3 1L7.6 11c1 2.3 2.9 4.2 5.2 5.2l1.2-1.3a1 1 0 0 1 1-.3l4 1c.5.1.8.5.8 1V20c0 .6-.4 1-1 1h-1.5C9.6 21 3 14.4 3 6.5V5z"/></svg>
+      </span>
+      <span class="action-label">Call</span>
+    </a>
+    <a class="action" href="https://wa.me/250787921794" target="_blank" rel="noopener">
+      <span class="action-icon">
+        <svg viewBox="0 0 24 24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6.4 17.6 4 20l2.5-2.4A8 8 0 1 1 9 19l-2.6-.4Z"/><path d="M8.7 8.6c.2-.5.5-.5.8-.5h.6c.2 0 .5 0 .7.5.3.6.9 1.9.9 2.1 0 .1.1.3 0 .5-.1.2-.2.3-.3.5l-.5.5c-.1.1-.3.3-.1.6.2.4.8 1.3 1.8 2.1 1.2 1 2.1 1.3 2.5 1.5.3.1.5.1.6-.1l.7-.8c.2-.3.5-.2.7-.1l1.8.9c.2.1.4.2.4.4.1.5-.1 1.4-.6 1.8-.5.5-1.5.9-2.6.5-1.5-.4-3.6-1.5-5.2-3.7-1.5-2-1.9-3.7-2-4.4-.1-.9.3-1.8.8-2.3Z"/></svg>
+      </span>
+      <span class="action-label">WhatsApp</span>
+    </a>
+    <a class="action" href="mailto:cyusaryannn@gmail.com">
+      <span class="action-icon">
+        <svg viewBox="0 0 24 24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5.5" width="17" height="13" rx="1.6"/><path d="m4.5 6.5 7.5 6 7.5-6"/></svg>
+      </span>
+      <span class="action-label">Email</span>
+    </a>
+    <a class="action" href="https://www.linkedin.com/in/ryan-cyusa-295440227" target="_blank" rel="noopener">
+      <span class="action-icon">
+        <svg viewBox="0 0 24 24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><path d="M8.2 10.2v6.1M8.2 7.9v.02M12 16.3v-3.7c0-1 .8-1.9 2-1.9s1.9.9 1.9 1.9v3.7"/></svg>
+      </span>
+      <span class="action-label">LinkedIn</span>
+    </a>
+  </nav>
+
+  <button class="copy-btn" id="copyBtn" type="button">
+    <svg viewBox="0 0 24 24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="8.5" y="8.5" width="11" height="11" rx="2"/><path d="M15 8.5V6a1.5 1.5 0 0 0-1.5-1.5H6A1.5 1.5 0 0 0 4.5 6v7.5A1.5 1.5 0 0 0 6 15h2.5"/></svg>
+    Copy Details
+  </button>
+  <p class="copy-status" id="copyStatus">Copied to clipboard</p>
+</div>
+
+<script>
+  (function () {
+    var btn = document.getElementById('copyBtn');
+    var status = document.getElementById('copyStatus');
+    var text = [
+      'Ryan Yvan Cyusa',
+      'Community Engagement & Communications Officer, Rinda Ubuzima',
+      'Kigali, Rwanda',
+      'Phone/WhatsApp: +250 787 921 794',
+      'Email: cyusaryannn@gmail.com',
+      'LinkedIn: https://www.linkedin.com/in/ryan-cyusa-295440227'
+    ].join('\n');
+
+    btn.addEventListener('click', function () {
+      function shown() {
+        status.classList.add('show');
+        clearTimeout(shown._t);
+        shown._t = setTimeout(function () { status.classList.remove('show'); }, 2200);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(shown).catch(fallback);
+      } else {
+        fallback();
+      }
+      function fallback() {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); } catch (e) {}
+        document.body.removeChild(ta);
+        shown();
+      }
+    });
+  })();
+
+  (function () {
+    var el = document.getElementById('localTime');
+    function fmt() {
+      try {
+        var s = new Intl.DateTimeFormat('en-GB', {
+          hour: '2-digit', minute: '2-digit', timeZone: 'Africa/Kigali'
+        }).format(new Date());
+        el.textContent = s + ' · GMT+2';
+      } catch (e) { el.textContent = 'GMT+2'; }
+    }
+    fmt();
+    setInterval(fmt, 30000);
+  })();
+</script>
+
+</body>
+</html>
